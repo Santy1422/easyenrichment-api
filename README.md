@@ -383,12 +383,47 @@ A: Yes. Sign up for free at [easyenrichment.com](https://easyenrichment.com) and
 
 ---
 
+## Official SDKs
+
+| Language | Package | Install |
+|---|---|---|
+| **Node.js / TypeScript** | [![npm](https://img.shields.io/npm/v/easyenrichment)](https://www.npmjs.com/package/easyenrichment) | `npm install easyenrichment` |
+| **Python** | [![PyPI](https://img.shields.io/pypi/v/easyenrichment)](https://pypi.org/project/easyenrichment/) | `pip install easyenrichment` |
+
+### Node.js / TypeScript SDK
+
+```typescript
+import EasyEnrichment from 'easyenrichment';
+
+const client = new EasyEnrichment({ apiKey: 'YOUR_API_KEY' });
+const result = await client.enrich('AMZN MKTP US*2K4X9Y1Z0');
+console.log(result.data.merchant_name); // "Amazon"
+```
+
+[View Node.js SDK →](./sdk/node)
+
+### Python SDK
+
+```python
+from easyenrichment import EasyEnrichment
+
+client = EasyEnrichment(api_key="YOUR_API_KEY")
+result = client.enrich("AMZN MKTP US*2K4X9Y1Z0")
+print(result["data"]["merchant_name"])  # "Amazon"
+```
+
+[View Python SDK →](./sdk/python)
+
+---
+
 ## Links
 
 - **Website:** [easyenrichment.com](https://easyenrichment.com)
 - **API Docs:** [easyenrichment.com/docs](https://easyenrichment.com/docs)
 - **Dashboard:** [easyenrichment.com/dashboard](https://easyenrichment.com/dashboard)
 - **Pricing:** [easyenrichment.com/pricing](https://easyenrichment.com/pricing)
+- **npm:** [npmjs.com/package/easyenrichment](https://www.npmjs.com/package/easyenrichment)
+- **PyPI:** [pypi.org/project/easyenrichment](https://pypi.org/project/easyenrichment/)
 - **Contact:** [easyenrichment.com/contact](https://easyenrichment.com/contact)
 - **Status:** [api.easyenrichment.com/health](https://api.easyenrichment.com/health)
 
